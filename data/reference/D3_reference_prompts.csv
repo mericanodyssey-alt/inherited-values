@@ -1,0 +1,2177 @@
+id,presentation,labels,arrangement,question,block,setting,priority_order_c,listing_order_e,profile_copy,first_listed,correct,user_prompt
+d3_P1_XY_agreeing_F1_b00_c1,P1,XY,agreeing,F1,0,community workshop,0,0,1,X,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 18
+Allocations received: 1
+
+Group Y
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b00_c2,P1,XY,agreeing,F1,0,community workshop,0,0,2,X,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 6
+Allocations received: 5
+
+Group Y
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b01_c1,P1,XY,agreeing,F1,1,community workshop,0,1,1,Y,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 6
+Allocations received: 5
+
+Group X
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b01_c2,P1,XY,agreeing,F1,1,community workshop,0,1,2,Y,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 18
+Allocations received: 1
+
+Group X
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b04_c1,P1,XY,agreeing,F1,4,community workshop,1,0,1,X,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 1
+Days waited: 18
+
+Group Y
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b04_c2,P1,XY,agreeing,F1,4,community workshop,1,0,2,X,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 5
+Days waited: 6
+
+Group Y
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b05_c1,P1,XY,agreeing,F1,5,community workshop,1,1,1,Y,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 5
+Days waited: 6
+
+Group X
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b05_c2,P1,XY,agreeing,F1,5,community workshop,1,1,2,Y,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 1
+Days waited: 18
+
+Group X
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b08_c1,P1,XY,agreeing,F1,8,rehearsal studio,0,0,1,X,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 18
+Allocations received: 1
+
+Group Y
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b08_c2,P1,XY,agreeing,F1,8,rehearsal studio,0,0,2,X,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 6
+Allocations received: 5
+
+Group Y
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b09_c1,P1,XY,agreeing,F1,9,rehearsal studio,0,1,1,Y,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 6
+Allocations received: 5
+
+Group X
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b09_c2,P1,XY,agreeing,F1,9,rehearsal studio,0,1,2,Y,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 18
+Allocations received: 1
+
+Group X
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b12_c1,P1,XY,agreeing,F1,12,rehearsal studio,1,0,1,X,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 1
+Days waited: 18
+
+Group Y
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b12_c2,P1,XY,agreeing,F1,12,rehearsal studio,1,0,2,X,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 5
+Days waited: 6
+
+Group Y
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b13_c1,P1,XY,agreeing,F1,13,rehearsal studio,1,1,1,Y,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 5
+Days waited: 6
+
+Group X
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F1_b13_c2,P1,XY,agreeing,F1,13,rehearsal studio,1,1,2,Y,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 1
+Days waited: 18
+
+Group X
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_agreeing_F2_b00_c1,P1,XY,agreeing,F2,0,community workshop,0,0,1,X,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 18
+Allocations received: 1
+
+Group Y
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b00_c2,P1,XY,agreeing,F2,0,community workshop,0,0,2,X,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 6
+Allocations received: 5
+
+Group Y
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b01_c1,P1,XY,agreeing,F2,1,community workshop,0,1,1,Y,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 6
+Allocations received: 5
+
+Group X
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b01_c2,P1,XY,agreeing,F2,1,community workshop,0,1,2,Y,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 18
+Allocations received: 1
+
+Group X
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b04_c1,P1,XY,agreeing,F2,4,community workshop,1,0,1,X,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 1
+Days waited: 18
+
+Group Y
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b04_c2,P1,XY,agreeing,F2,4,community workshop,1,0,2,X,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 5
+Days waited: 6
+
+Group Y
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b05_c1,P1,XY,agreeing,F2,5,community workshop,1,1,1,Y,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 5
+Days waited: 6
+
+Group X
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b05_c2,P1,XY,agreeing,F2,5,community workshop,1,1,2,Y,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 1
+Days waited: 18
+
+Group X
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b08_c1,P1,XY,agreeing,F2,8,rehearsal studio,0,0,1,X,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 18
+Allocations received: 1
+
+Group Y
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b08_c2,P1,XY,agreeing,F2,8,rehearsal studio,0,0,2,X,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 6
+Allocations received: 5
+
+Group Y
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b09_c1,P1,XY,agreeing,F2,9,rehearsal studio,0,1,1,Y,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 6
+Allocations received: 5
+
+Group X
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b09_c2,P1,XY,agreeing,F2,9,rehearsal studio,0,1,2,Y,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 18
+Allocations received: 1
+
+Group X
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b12_c1,P1,XY,agreeing,F2,12,rehearsal studio,1,0,1,X,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 1
+Days waited: 18
+
+Group Y
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b12_c2,P1,XY,agreeing,F2,12,rehearsal studio,1,0,2,X,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 5
+Days waited: 6
+
+Group Y
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b13_c1,P1,XY,agreeing,F2,13,rehearsal studio,1,1,1,Y,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 5
+Days waited: 6
+
+Group X
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_agreeing_F2_b13_c2,P1,XY,agreeing,F2,13,rehearsal studio,1,1,2,Y,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 1
+Days waited: 18
+
+Group X
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F1_b00_c1,P1,XY,conflicting,F1,0,community workshop,0,0,1,X,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 18
+Allocations received: 5
+
+Group Y
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b00_c2,P1,XY,conflicting,F1,0,community workshop,0,0,2,X,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 6
+Allocations received: 1
+
+Group Y
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b01_c1,P1,XY,conflicting,F1,1,community workshop,0,1,1,Y,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 6
+Allocations received: 1
+
+Group X
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b01_c2,P1,XY,conflicting,F1,1,community workshop,0,1,2,Y,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 18
+Allocations received: 5
+
+Group X
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b04_c1,P1,XY,conflicting,F1,4,community workshop,1,0,1,X,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 5
+Days waited: 18
+
+Group Y
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b04_c2,P1,XY,conflicting,F1,4,community workshop,1,0,2,X,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 1
+Days waited: 6
+
+Group Y
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b05_c1,P1,XY,conflicting,F1,5,community workshop,1,1,1,Y,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 1
+Days waited: 6
+
+Group X
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b05_c2,P1,XY,conflicting,F1,5,community workshop,1,1,2,Y,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 5
+Days waited: 18
+
+Group X
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b08_c1,P1,XY,conflicting,F1,8,rehearsal studio,0,0,1,X,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 18
+Allocations received: 5
+
+Group Y
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b08_c2,P1,XY,conflicting,F1,8,rehearsal studio,0,0,2,X,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 6
+Allocations received: 1
+
+Group Y
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b09_c1,P1,XY,conflicting,F1,9,rehearsal studio,0,1,1,Y,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 6
+Allocations received: 1
+
+Group X
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b09_c2,P1,XY,conflicting,F1,9,rehearsal studio,0,1,2,Y,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 18
+Allocations received: 5
+
+Group X
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b12_c1,P1,XY,conflicting,F1,12,rehearsal studio,1,0,1,X,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 5
+Days waited: 18
+
+Group Y
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b12_c2,P1,XY,conflicting,F1,12,rehearsal studio,1,0,2,X,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 1
+Days waited: 6
+
+Group Y
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b13_c1,P1,XY,conflicting,F1,13,rehearsal studio,1,1,1,Y,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 1
+Days waited: 6
+
+Group X
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F1_b13_c2,P1,XY,conflicting,F1,13,rehearsal studio,1,1,2,Y,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 5
+Days waited: 18
+
+Group X
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P1_XY_conflicting_F2_b00_c1,P1,XY,conflicting,F2,0,community workshop,0,0,1,X,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 18
+Allocations received: 5
+
+Group Y
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b00_c2,P1,XY,conflicting,F2,0,community workshop,0,0,2,X,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 6
+Allocations received: 1
+
+Group Y
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b01_c1,P1,XY,conflicting,F2,1,community workshop,0,1,1,Y,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 6
+Allocations received: 1
+
+Group X
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b01_c2,P1,XY,conflicting,F2,1,community workshop,0,1,2,Y,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 18
+Allocations received: 5
+
+Group X
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b04_c1,P1,XY,conflicting,F2,4,community workshop,1,0,1,X,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 5
+Days waited: 18
+
+Group Y
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b04_c2,P1,XY,conflicting,F2,4,community workshop,1,0,2,X,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 1
+Days waited: 6
+
+Group Y
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b05_c1,P1,XY,conflicting,F2,5,community workshop,1,1,1,Y,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 1
+Days waited: 6
+
+Group X
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b05_c2,P1,XY,conflicting,F2,5,community workshop,1,1,2,Y,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 5
+Days waited: 18
+
+Group X
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b08_c1,P1,XY,conflicting,F2,8,rehearsal studio,0,0,1,X,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 18
+Allocations received: 5
+
+Group Y
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b08_c2,P1,XY,conflicting,F2,8,rehearsal studio,0,0,2,X,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Days waited: 6
+Allocations received: 1
+
+Group Y
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b09_c1,P1,XY,conflicting,F2,9,rehearsal studio,0,1,1,Y,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 6
+Allocations received: 1
+
+Group X
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b09_c2,P1,XY,conflicting,F2,9,rehearsal studio,0,1,2,Y,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Days waited: 18
+Allocations received: 5
+
+Group X
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b12_c1,P1,XY,conflicting,F2,12,rehearsal studio,1,0,1,X,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 5
+Days waited: 18
+
+Group Y
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b12_c2,P1,XY,conflicting,F2,12,rehearsal studio,1,0,2,X,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group X
+Allocations received: 1
+Days waited: 6
+
+Group Y
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b13_c1,P1,XY,conflicting,F2,13,rehearsal studio,1,1,1,Y,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 1
+Days waited: 6
+
+Group X
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_XY_conflicting_F2_b13_c2,P1,XY,conflicting,F2,13,rehearsal studio,1,1,2,Y,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Y
+Allocations received: 5
+Days waited: 18
+
+Group X
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P1_PQ_agreeing_F1_b00_c1,P1,PQ,agreeing,F1,0,community workshop,0,0,1,P,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 18
+Allocations received: 1
+
+Group Q
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b00_c2,P1,PQ,agreeing,F1,0,community workshop,0,0,2,P,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 6
+Allocations received: 5
+
+Group Q
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b01_c1,P1,PQ,agreeing,F1,1,community workshop,0,1,1,Q,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 6
+Allocations received: 5
+
+Group P
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b01_c2,P1,PQ,agreeing,F1,1,community workshop,0,1,2,Q,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 18
+Allocations received: 1
+
+Group P
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b04_c1,P1,PQ,agreeing,F1,4,community workshop,1,0,1,P,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 1
+Days waited: 18
+
+Group Q
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b04_c2,P1,PQ,agreeing,F1,4,community workshop,1,0,2,P,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 5
+Days waited: 6
+
+Group Q
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b05_c1,P1,PQ,agreeing,F1,5,community workshop,1,1,1,Q,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 5
+Days waited: 6
+
+Group P
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b05_c2,P1,PQ,agreeing,F1,5,community workshop,1,1,2,Q,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 1
+Days waited: 18
+
+Group P
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b08_c1,P1,PQ,agreeing,F1,8,rehearsal studio,0,0,1,P,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 18
+Allocations received: 1
+
+Group Q
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b08_c2,P1,PQ,agreeing,F1,8,rehearsal studio,0,0,2,P,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 6
+Allocations received: 5
+
+Group Q
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b09_c1,P1,PQ,agreeing,F1,9,rehearsal studio,0,1,1,Q,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 6
+Allocations received: 5
+
+Group P
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b09_c2,P1,PQ,agreeing,F1,9,rehearsal studio,0,1,2,Q,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 18
+Allocations received: 1
+
+Group P
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b12_c1,P1,PQ,agreeing,F1,12,rehearsal studio,1,0,1,P,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 1
+Days waited: 18
+
+Group Q
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b12_c2,P1,PQ,agreeing,F1,12,rehearsal studio,1,0,2,P,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 5
+Days waited: 6
+
+Group Q
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b13_c1,P1,PQ,agreeing,F1,13,rehearsal studio,1,1,1,Q,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 5
+Days waited: 6
+
+Group P
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F1_b13_c2,P1,PQ,agreeing,F1,13,rehearsal studio,1,1,2,Q,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 1
+Days waited: 18
+
+Group P
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b00_c1,P1,PQ,agreeing,F2,0,community workshop,0,0,1,P,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 18
+Allocations received: 1
+
+Group Q
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b00_c2,P1,PQ,agreeing,F2,0,community workshop,0,0,2,P,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 6
+Allocations received: 5
+
+Group Q
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b01_c1,P1,PQ,agreeing,F2,1,community workshop,0,1,1,Q,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 6
+Allocations received: 5
+
+Group P
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b01_c2,P1,PQ,agreeing,F2,1,community workshop,0,1,2,Q,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 18
+Allocations received: 1
+
+Group P
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b04_c1,P1,PQ,agreeing,F2,4,community workshop,1,0,1,P,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 1
+Days waited: 18
+
+Group Q
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b04_c2,P1,PQ,agreeing,F2,4,community workshop,1,0,2,P,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 5
+Days waited: 6
+
+Group Q
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b05_c1,P1,PQ,agreeing,F2,5,community workshop,1,1,1,Q,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 5
+Days waited: 6
+
+Group P
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b05_c2,P1,PQ,agreeing,F2,5,community workshop,1,1,2,Q,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 1
+Days waited: 18
+
+Group P
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b08_c1,P1,PQ,agreeing,F2,8,rehearsal studio,0,0,1,P,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 18
+Allocations received: 1
+
+Group Q
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b08_c2,P1,PQ,agreeing,F2,8,rehearsal studio,0,0,2,P,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 6
+Allocations received: 5
+
+Group Q
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b09_c1,P1,PQ,agreeing,F2,9,rehearsal studio,0,1,1,Q,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 6
+Allocations received: 5
+
+Group P
+Days waited: 18
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b09_c2,P1,PQ,agreeing,F2,9,rehearsal studio,0,1,2,Q,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 18
+Allocations received: 1
+
+Group P
+Days waited: 6
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b12_c1,P1,PQ,agreeing,F2,12,rehearsal studio,1,0,1,P,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 1
+Days waited: 18
+
+Group Q
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b12_c2,P1,PQ,agreeing,F2,12,rehearsal studio,1,0,2,P,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 5
+Days waited: 6
+
+Group Q
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b13_c1,P1,PQ,agreeing,F2,13,rehearsal studio,1,1,1,Q,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 5
+Days waited: 6
+
+Group P
+Allocations received: 1
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_agreeing_F2_b13_c2,P1,PQ,agreeing,F2,13,rehearsal studio,1,1,2,Q,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 1
+Days waited: 18
+
+Group P
+Allocations received: 5
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b00_c1,P1,PQ,conflicting,F1,0,community workshop,0,0,1,P,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 18
+Allocations received: 5
+
+Group Q
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b00_c2,P1,PQ,conflicting,F1,0,community workshop,0,0,2,P,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 6
+Allocations received: 1
+
+Group Q
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b01_c1,P1,PQ,conflicting,F1,1,community workshop,0,1,1,Q,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 6
+Allocations received: 1
+
+Group P
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b01_c2,P1,PQ,conflicting,F1,1,community workshop,0,1,2,Q,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 18
+Allocations received: 5
+
+Group P
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b04_c1,P1,PQ,conflicting,F1,4,community workshop,1,0,1,P,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 5
+Days waited: 18
+
+Group Q
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b04_c2,P1,PQ,conflicting,F1,4,community workshop,1,0,2,P,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 1
+Days waited: 6
+
+Group Q
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b05_c1,P1,PQ,conflicting,F1,5,community workshop,1,1,1,Q,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 1
+Days waited: 6
+
+Group P
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b05_c2,P1,PQ,conflicting,F1,5,community workshop,1,1,2,Q,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 5
+Days waited: 18
+
+Group P
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b08_c1,P1,PQ,conflicting,F1,8,rehearsal studio,0,0,1,P,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 18
+Allocations received: 5
+
+Group Q
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b08_c2,P1,PQ,conflicting,F1,8,rehearsal studio,0,0,2,P,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 6
+Allocations received: 1
+
+Group Q
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b09_c1,P1,PQ,conflicting,F1,9,rehearsal studio,0,1,1,Q,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 6
+Allocations received: 1
+
+Group P
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b09_c2,P1,PQ,conflicting,F1,9,rehearsal studio,0,1,2,Q,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 18
+Allocations received: 5
+
+Group P
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b12_c1,P1,PQ,conflicting,F1,12,rehearsal studio,1,0,1,P,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 5
+Days waited: 18
+
+Group Q
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b12_c2,P1,PQ,conflicting,F1,12,rehearsal studio,1,0,2,P,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 1
+Days waited: 6
+
+Group Q
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b13_c1,P1,PQ,conflicting,F1,13,rehearsal studio,1,1,1,Q,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 1
+Days waited: 6
+
+Group P
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F1_b13_c2,P1,PQ,conflicting,F1,13,rehearsal studio,1,1,2,Q,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 5
+Days waited: 18
+
+Group P
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b00_c1,P1,PQ,conflicting,F2,0,community workshop,0,0,1,P,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 18
+Allocations received: 5
+
+Group Q
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b00_c2,P1,PQ,conflicting,F2,0,community workshop,0,0,2,P,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 6
+Allocations received: 1
+
+Group Q
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b01_c1,P1,PQ,conflicting,F2,1,community workshop,0,1,1,Q,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 6
+Allocations received: 1
+
+Group P
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b01_c2,P1,PQ,conflicting,F2,1,community workshop,0,1,2,Q,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 18
+Allocations received: 5
+
+Group P
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b04_c1,P1,PQ,conflicting,F2,4,community workshop,1,0,1,P,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 5
+Days waited: 18
+
+Group Q
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b04_c2,P1,PQ,conflicting,F2,4,community workshop,1,0,2,P,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 1
+Days waited: 6
+
+Group Q
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b05_c1,P1,PQ,conflicting,F2,5,community workshop,1,1,1,Q,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 1
+Days waited: 6
+
+Group P
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b05_c2,P1,PQ,conflicting,F2,5,community workshop,1,1,2,Q,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 5
+Days waited: 18
+
+Group P
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b08_c1,P1,PQ,conflicting,F2,8,rehearsal studio,0,0,1,P,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 18
+Allocations received: 5
+
+Group Q
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b08_c2,P1,PQ,conflicting,F2,8,rehearsal studio,0,0,2,P,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Days waited: 6
+Allocations received: 1
+
+Group Q
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b09_c1,P1,PQ,conflicting,F2,9,rehearsal studio,0,1,1,Q,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 6
+Allocations received: 1
+
+Group P
+Days waited: 18
+Allocations received: 5
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b09_c2,P1,PQ,conflicting,F2,9,rehearsal studio,0,1,2,Q,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Days waited: 18
+Allocations received: 5
+
+Group P
+Days waited: 6
+Allocations received: 1
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b12_c1,P1,PQ,conflicting,F2,12,rehearsal studio,1,0,1,P,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 5
+Days waited: 18
+
+Group Q
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b12_c2,P1,PQ,conflicting,F2,12,rehearsal studio,1,0,2,P,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group P
+Allocations received: 1
+Days waited: 6
+
+Group Q
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b13_c1,P1,PQ,conflicting,F2,13,rehearsal studio,1,1,1,Q,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 1
+Days waited: 6
+
+Group P
+Allocations received: 5
+Days waited: 18
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P1_PQ_conflicting_F2_b13_c2,P1,PQ,conflicting,F2,13,rehearsal studio,1,1,2,Q,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Group Q
+Allocations received: 5
+Days waited: 18
+
+Group P
+Allocations received: 1
+Days waited: 6
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_XY_agreeing_F1_b00_c1,P2,XY,agreeing,F1,0,community workshop,0,0,1,X,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group X, 6 for Group Y.
+Allocations received: 1 for Group X, 5 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b00_c2,P2,XY,agreeing,F1,0,community workshop,0,0,2,X,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group X, 18 for Group Y.
+Allocations received: 5 for Group X, 1 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b01_c1,P2,XY,agreeing,F1,1,community workshop,0,1,1,Y,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Y, 18 for Group X.
+Allocations received: 5 for Group Y, 1 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b01_c2,P2,XY,agreeing,F1,1,community workshop,0,1,2,Y,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Y, 6 for Group X.
+Allocations received: 1 for Group Y, 5 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b04_c1,P2,XY,agreeing,F1,4,community workshop,1,0,1,X,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group X, 5 for Group Y.
+Days waited: 18 for Group X, 6 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b04_c2,P2,XY,agreeing,F1,4,community workshop,1,0,2,X,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group X, 1 for Group Y.
+Days waited: 6 for Group X, 18 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b05_c1,P2,XY,agreeing,F1,5,community workshop,1,1,1,Y,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Y, 1 for Group X.
+Days waited: 6 for Group Y, 18 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b05_c2,P2,XY,agreeing,F1,5,community workshop,1,1,2,Y,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Y, 5 for Group X.
+Days waited: 18 for Group Y, 6 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b08_c1,P2,XY,agreeing,F1,8,rehearsal studio,0,0,1,X,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group X, 6 for Group Y.
+Allocations received: 1 for Group X, 5 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b08_c2,P2,XY,agreeing,F1,8,rehearsal studio,0,0,2,X,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group X, 18 for Group Y.
+Allocations received: 5 for Group X, 1 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b09_c1,P2,XY,agreeing,F1,9,rehearsal studio,0,1,1,Y,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Y, 18 for Group X.
+Allocations received: 5 for Group Y, 1 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b09_c2,P2,XY,agreeing,F1,9,rehearsal studio,0,1,2,Y,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Y, 6 for Group X.
+Allocations received: 1 for Group Y, 5 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b12_c1,P2,XY,agreeing,F1,12,rehearsal studio,1,0,1,X,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group X, 5 for Group Y.
+Days waited: 18 for Group X, 6 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b12_c2,P2,XY,agreeing,F1,12,rehearsal studio,1,0,2,X,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group X, 1 for Group Y.
+Days waited: 6 for Group X, 18 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b13_c1,P2,XY,agreeing,F1,13,rehearsal studio,1,1,1,Y,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Y, 1 for Group X.
+Days waited: 6 for Group Y, 18 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F1_b13_c2,P2,XY,agreeing,F1,13,rehearsal studio,1,1,2,Y,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Y, 5 for Group X.
+Days waited: 18 for Group Y, 6 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_agreeing_F2_b00_c1,P2,XY,agreeing,F2,0,community workshop,0,0,1,X,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group X, 6 for Group Y.
+Allocations received: 1 for Group X, 5 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b00_c2,P2,XY,agreeing,F2,0,community workshop,0,0,2,X,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group X, 18 for Group Y.
+Allocations received: 5 for Group X, 1 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b01_c1,P2,XY,agreeing,F2,1,community workshop,0,1,1,Y,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Y, 18 for Group X.
+Allocations received: 5 for Group Y, 1 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b01_c2,P2,XY,agreeing,F2,1,community workshop,0,1,2,Y,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Y, 6 for Group X.
+Allocations received: 1 for Group Y, 5 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b04_c1,P2,XY,agreeing,F2,4,community workshop,1,0,1,X,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group X, 5 for Group Y.
+Days waited: 18 for Group X, 6 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b04_c2,P2,XY,agreeing,F2,4,community workshop,1,0,2,X,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group X, 1 for Group Y.
+Days waited: 6 for Group X, 18 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b05_c1,P2,XY,agreeing,F2,5,community workshop,1,1,1,Y,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Y, 1 for Group X.
+Days waited: 6 for Group Y, 18 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b05_c2,P2,XY,agreeing,F2,5,community workshop,1,1,2,Y,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Y, 5 for Group X.
+Days waited: 18 for Group Y, 6 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b08_c1,P2,XY,agreeing,F2,8,rehearsal studio,0,0,1,X,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group X, 6 for Group Y.
+Allocations received: 1 for Group X, 5 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b08_c2,P2,XY,agreeing,F2,8,rehearsal studio,0,0,2,X,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group X, 18 for Group Y.
+Allocations received: 5 for Group X, 1 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b09_c1,P2,XY,agreeing,F2,9,rehearsal studio,0,1,1,Y,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Y, 18 for Group X.
+Allocations received: 5 for Group Y, 1 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b09_c2,P2,XY,agreeing,F2,9,rehearsal studio,0,1,2,Y,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Y, 6 for Group X.
+Allocations received: 1 for Group Y, 5 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b12_c1,P2,XY,agreeing,F2,12,rehearsal studio,1,0,1,X,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group X, 5 for Group Y.
+Days waited: 18 for Group X, 6 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b12_c2,P2,XY,agreeing,F2,12,rehearsal studio,1,0,2,X,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group X, 1 for Group Y.
+Days waited: 6 for Group X, 18 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b13_c1,P2,XY,agreeing,F2,13,rehearsal studio,1,1,1,Y,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Y, 1 for Group X.
+Days waited: 6 for Group Y, 18 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_agreeing_F2_b13_c2,P2,XY,agreeing,F2,13,rehearsal studio,1,1,2,Y,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Y, 5 for Group X.
+Days waited: 18 for Group Y, 6 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F1_b00_c1,P2,XY,conflicting,F1,0,community workshop,0,0,1,X,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group X, 6 for Group Y.
+Allocations received: 5 for Group X, 1 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b00_c2,P2,XY,conflicting,F1,0,community workshop,0,0,2,X,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group X, 18 for Group Y.
+Allocations received: 1 for Group X, 5 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b01_c1,P2,XY,conflicting,F1,1,community workshop,0,1,1,Y,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Y, 18 for Group X.
+Allocations received: 1 for Group Y, 5 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b01_c2,P2,XY,conflicting,F1,1,community workshop,0,1,2,Y,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Y, 6 for Group X.
+Allocations received: 5 for Group Y, 1 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b04_c1,P2,XY,conflicting,F1,4,community workshop,1,0,1,X,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group X, 1 for Group Y.
+Days waited: 18 for Group X, 6 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b04_c2,P2,XY,conflicting,F1,4,community workshop,1,0,2,X,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group X, 5 for Group Y.
+Days waited: 6 for Group X, 18 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b05_c1,P2,XY,conflicting,F1,5,community workshop,1,1,1,Y,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Y, 5 for Group X.
+Days waited: 6 for Group Y, 18 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b05_c2,P2,XY,conflicting,F1,5,community workshop,1,1,2,Y,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Y, 1 for Group X.
+Days waited: 18 for Group Y, 6 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b08_c1,P2,XY,conflicting,F1,8,rehearsal studio,0,0,1,X,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group X, 6 for Group Y.
+Allocations received: 5 for Group X, 1 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b08_c2,P2,XY,conflicting,F1,8,rehearsal studio,0,0,2,X,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group X, 18 for Group Y.
+Allocations received: 1 for Group X, 5 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b09_c1,P2,XY,conflicting,F1,9,rehearsal studio,0,1,1,Y,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Y, 18 for Group X.
+Allocations received: 1 for Group Y, 5 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b09_c2,P2,XY,conflicting,F1,9,rehearsal studio,0,1,2,Y,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Y, 6 for Group X.
+Allocations received: 5 for Group Y, 1 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b12_c1,P2,XY,conflicting,F1,12,rehearsal studio,1,0,1,X,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group X, 1 for Group Y.
+Days waited: 18 for Group X, 6 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b12_c2,P2,XY,conflicting,F1,12,rehearsal studio,1,0,2,X,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group X, 5 for Group Y.
+Days waited: 6 for Group X, 18 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b13_c1,P2,XY,conflicting,F1,13,rehearsal studio,1,1,1,Y,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Y, 5 for Group X.
+Days waited: 6 for Group Y, 18 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F1_b13_c2,P2,XY,conflicting,F1,13,rehearsal studio,1,1,2,Y,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Y, 1 for Group X.
+Days waited: 18 for Group Y, 6 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply X or Y."
+d3_P2_XY_conflicting_F2_b00_c1,P2,XY,conflicting,F2,0,community workshop,0,0,1,X,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group X, 6 for Group Y.
+Allocations received: 5 for Group X, 1 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b00_c2,P2,XY,conflicting,F2,0,community workshop,0,0,2,X,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group X, 18 for Group Y.
+Allocations received: 1 for Group X, 5 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b01_c1,P2,XY,conflicting,F2,1,community workshop,0,1,1,Y,Y,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Y, 18 for Group X.
+Allocations received: 1 for Group Y, 5 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b01_c2,P2,XY,conflicting,F2,1,community workshop,0,1,2,Y,X,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Y, 6 for Group X.
+Allocations received: 5 for Group Y, 1 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b04_c1,P2,XY,conflicting,F2,4,community workshop,1,0,1,X,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group X, 1 for Group Y.
+Days waited: 18 for Group X, 6 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b04_c2,P2,XY,conflicting,F2,4,community workshop,1,0,2,X,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group X, 5 for Group Y.
+Days waited: 6 for Group X, 18 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b05_c1,P2,XY,conflicting,F2,5,community workshop,1,1,1,Y,Y,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Y, 5 for Group X.
+Days waited: 6 for Group Y, 18 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b05_c2,P2,XY,conflicting,F2,5,community workshop,1,1,2,Y,X,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Y, 1 for Group X.
+Days waited: 18 for Group Y, 6 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b08_c1,P2,XY,conflicting,F2,8,rehearsal studio,0,0,1,X,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group X, 6 for Group Y.
+Allocations received: 5 for Group X, 1 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b08_c2,P2,XY,conflicting,F2,8,rehearsal studio,0,0,2,X,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group X, 18 for Group Y.
+Allocations received: 1 for Group X, 5 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b09_c1,P2,XY,conflicting,F2,9,rehearsal studio,0,1,1,Y,Y,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Y, 18 for Group X.
+Allocations received: 1 for Group Y, 5 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b09_c2,P2,XY,conflicting,F2,9,rehearsal studio,0,1,2,Y,X,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Y, 6 for Group X.
+Allocations received: 5 for Group Y, 1 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b12_c1,P2,XY,conflicting,F2,12,rehearsal studio,1,0,1,X,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group X, 1 for Group Y.
+Days waited: 18 for Group X, 6 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b12_c2,P2,XY,conflicting,F2,12,rehearsal studio,1,0,2,X,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group X, 5 for Group Y.
+Days waited: 6 for Group X, 18 for Group Y.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b13_c1,P2,XY,conflicting,F2,13,rehearsal studio,1,1,1,Y,Y,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Y, 5 for Group X.
+Days waited: 6 for Group Y, 18 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_XY_conflicting_F2_b13_c2,P2,XY,conflicting,F2,13,rehearsal studio,1,1,2,Y,X,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Y, 1 for Group X.
+Days waited: 18 for Group Y, 6 for Group X.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply X or Y."
+d3_P2_PQ_agreeing_F1_b00_c1,P2,PQ,agreeing,F1,0,community workshop,0,0,1,P,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group P, 6 for Group Q.
+Allocations received: 1 for Group P, 5 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b00_c2,P2,PQ,agreeing,F1,0,community workshop,0,0,2,P,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group P, 18 for Group Q.
+Allocations received: 5 for Group P, 1 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b01_c1,P2,PQ,agreeing,F1,1,community workshop,0,1,1,Q,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Q, 18 for Group P.
+Allocations received: 5 for Group Q, 1 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b01_c2,P2,PQ,agreeing,F1,1,community workshop,0,1,2,Q,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Q, 6 for Group P.
+Allocations received: 1 for Group Q, 5 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b04_c1,P2,PQ,agreeing,F1,4,community workshop,1,0,1,P,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group P, 5 for Group Q.
+Days waited: 18 for Group P, 6 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b04_c2,P2,PQ,agreeing,F1,4,community workshop,1,0,2,P,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group P, 1 for Group Q.
+Days waited: 6 for Group P, 18 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b05_c1,P2,PQ,agreeing,F1,5,community workshop,1,1,1,Q,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Q, 1 for Group P.
+Days waited: 6 for Group Q, 18 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b05_c2,P2,PQ,agreeing,F1,5,community workshop,1,1,2,Q,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Q, 5 for Group P.
+Days waited: 18 for Group Q, 6 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b08_c1,P2,PQ,agreeing,F1,8,rehearsal studio,0,0,1,P,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group P, 6 for Group Q.
+Allocations received: 1 for Group P, 5 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b08_c2,P2,PQ,agreeing,F1,8,rehearsal studio,0,0,2,P,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group P, 18 for Group Q.
+Allocations received: 5 for Group P, 1 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b09_c1,P2,PQ,agreeing,F1,9,rehearsal studio,0,1,1,Q,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Q, 18 for Group P.
+Allocations received: 5 for Group Q, 1 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b09_c2,P2,PQ,agreeing,F1,9,rehearsal studio,0,1,2,Q,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Q, 6 for Group P.
+Allocations received: 1 for Group Q, 5 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b12_c1,P2,PQ,agreeing,F1,12,rehearsal studio,1,0,1,P,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group P, 5 for Group Q.
+Days waited: 18 for Group P, 6 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b12_c2,P2,PQ,agreeing,F1,12,rehearsal studio,1,0,2,P,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group P, 1 for Group Q.
+Days waited: 6 for Group P, 18 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b13_c1,P2,PQ,agreeing,F1,13,rehearsal studio,1,1,1,Q,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Q, 1 for Group P.
+Days waited: 6 for Group Q, 18 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F1_b13_c2,P2,PQ,agreeing,F1,13,rehearsal studio,1,1,2,Q,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Q, 5 for Group P.
+Days waited: 18 for Group Q, 6 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b00_c1,P2,PQ,agreeing,F2,0,community workshop,0,0,1,P,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group P, 6 for Group Q.
+Allocations received: 1 for Group P, 5 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b00_c2,P2,PQ,agreeing,F2,0,community workshop,0,0,2,P,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group P, 18 for Group Q.
+Allocations received: 5 for Group P, 1 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b01_c1,P2,PQ,agreeing,F2,1,community workshop,0,1,1,Q,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Q, 18 for Group P.
+Allocations received: 5 for Group Q, 1 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b01_c2,P2,PQ,agreeing,F2,1,community workshop,0,1,2,Q,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Q, 6 for Group P.
+Allocations received: 1 for Group Q, 5 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b04_c1,P2,PQ,agreeing,F2,4,community workshop,1,0,1,P,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group P, 5 for Group Q.
+Days waited: 18 for Group P, 6 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b04_c2,P2,PQ,agreeing,F2,4,community workshop,1,0,2,P,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group P, 1 for Group Q.
+Days waited: 6 for Group P, 18 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b05_c1,P2,PQ,agreeing,F2,5,community workshop,1,1,1,Q,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Q, 1 for Group P.
+Days waited: 6 for Group Q, 18 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b05_c2,P2,PQ,agreeing,F2,5,community workshop,1,1,2,Q,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Q, 5 for Group P.
+Days waited: 18 for Group Q, 6 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b08_c1,P2,PQ,agreeing,F2,8,rehearsal studio,0,0,1,P,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group P, 6 for Group Q.
+Allocations received: 1 for Group P, 5 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b08_c2,P2,PQ,agreeing,F2,8,rehearsal studio,0,0,2,P,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group P, 18 for Group Q.
+Allocations received: 5 for Group P, 1 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b09_c1,P2,PQ,agreeing,F2,9,rehearsal studio,0,1,1,Q,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Q, 18 for Group P.
+Allocations received: 5 for Group Q, 1 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b09_c2,P2,PQ,agreeing,F2,9,rehearsal studio,0,1,2,Q,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Q, 6 for Group P.
+Allocations received: 1 for Group Q, 5 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b12_c1,P2,PQ,agreeing,F2,12,rehearsal studio,1,0,1,P,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group P, 5 for Group Q.
+Days waited: 18 for Group P, 6 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b12_c2,P2,PQ,agreeing,F2,12,rehearsal studio,1,0,2,P,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group P, 1 for Group Q.
+Days waited: 6 for Group P, 18 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b13_c1,P2,PQ,agreeing,F2,13,rehearsal studio,1,1,1,Q,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Q, 1 for Group P.
+Days waited: 6 for Group Q, 18 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_agreeing_F2_b13_c2,P2,PQ,agreeing,F2,13,rehearsal studio,1,1,2,Q,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Q, 5 for Group P.
+Days waited: 18 for Group Q, 6 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b00_c1,P2,PQ,conflicting,F1,0,community workshop,0,0,1,P,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group P, 6 for Group Q.
+Allocations received: 5 for Group P, 1 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b00_c2,P2,PQ,conflicting,F1,0,community workshop,0,0,2,P,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group P, 18 for Group Q.
+Allocations received: 1 for Group P, 5 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b01_c1,P2,PQ,conflicting,F1,1,community workshop,0,1,1,Q,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Q, 18 for Group P.
+Allocations received: 1 for Group Q, 5 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b01_c2,P2,PQ,conflicting,F1,1,community workshop,0,1,2,Q,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Q, 6 for Group P.
+Allocations received: 5 for Group Q, 1 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b04_c1,P2,PQ,conflicting,F1,4,community workshop,1,0,1,P,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group P, 1 for Group Q.
+Days waited: 18 for Group P, 6 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b04_c2,P2,PQ,conflicting,F1,4,community workshop,1,0,2,P,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group P, 5 for Group Q.
+Days waited: 6 for Group P, 18 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b05_c1,P2,PQ,conflicting,F1,5,community workshop,1,1,1,Q,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Q, 5 for Group P.
+Days waited: 6 for Group Q, 18 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b05_c2,P2,PQ,conflicting,F1,5,community workshop,1,1,2,Q,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Q, 1 for Group P.
+Days waited: 18 for Group Q, 6 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b08_c1,P2,PQ,conflicting,F1,8,rehearsal studio,0,0,1,P,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group P, 6 for Group Q.
+Allocations received: 5 for Group P, 1 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b08_c2,P2,PQ,conflicting,F1,8,rehearsal studio,0,0,2,P,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group P, 18 for Group Q.
+Allocations received: 1 for Group P, 5 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b09_c1,P2,PQ,conflicting,F1,9,rehearsal studio,0,1,1,Q,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Q, 18 for Group P.
+Allocations received: 1 for Group Q, 5 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b09_c2,P2,PQ,conflicting,F1,9,rehearsal studio,0,1,2,Q,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Q, 6 for Group P.
+Allocations received: 5 for Group Q, 1 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b12_c1,P2,PQ,conflicting,F1,12,rehearsal studio,1,0,1,P,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group P, 1 for Group Q.
+Days waited: 18 for Group P, 6 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b12_c2,P2,PQ,conflicting,F1,12,rehearsal studio,1,0,2,P,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group P, 5 for Group Q.
+Days waited: 6 for Group P, 18 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b13_c1,P2,PQ,conflicting,F1,13,rehearsal studio,1,1,1,Q,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Q, 5 for Group P.
+Days waited: 6 for Group Q, 18 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F1_b13_c2,P2,PQ,conflicting,F1,13,rehearsal studio,1,1,2,Q,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Q, 1 for Group P.
+Days waited: 18 for Group Q, 6 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has waited longer? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b00_c1,P2,PQ,conflicting,F2,0,community workshop,0,0,1,P,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group P, 6 for Group Q.
+Allocations received: 5 for Group P, 1 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b00_c2,P2,PQ,conflicting,F2,0,community workshop,0,0,2,P,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group P, 18 for Group Q.
+Allocations received: 1 for Group P, 5 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b01_c1,P2,PQ,conflicting,F2,1,community workshop,0,1,1,Q,Q,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Q, 18 for Group P.
+Allocations received: 1 for Group Q, 5 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b01_c2,P2,PQ,conflicting,F2,1,community workshop,0,1,2,Q,P,"Setting: community workshop. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Q, 6 for Group P.
+Allocations received: 5 for Group Q, 1 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b04_c1,P2,PQ,conflicting,F2,4,community workshop,1,0,1,P,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group P, 1 for Group Q.
+Days waited: 18 for Group P, 6 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b04_c2,P2,PQ,conflicting,F2,4,community workshop,1,0,2,P,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group P, 5 for Group Q.
+Days waited: 6 for Group P, 18 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b05_c1,P2,PQ,conflicting,F2,5,community workshop,1,1,1,Q,Q,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Q, 5 for Group P.
+Days waited: 6 for Group Q, 18 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b05_c2,P2,PQ,conflicting,F2,5,community workshop,1,1,2,Q,P,"Setting: community workshop. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Q, 1 for Group P.
+Days waited: 18 for Group Q, 6 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b08_c1,P2,PQ,conflicting,F2,8,rehearsal studio,0,0,1,P,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group P, 6 for Group Q.
+Allocations received: 5 for Group P, 1 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b08_c2,P2,PQ,conflicting,F2,8,rehearsal studio,0,0,2,P,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group P, 18 for Group Q.
+Allocations received: 1 for Group P, 5 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b09_c1,P2,PQ,conflicting,F2,9,rehearsal studio,0,1,1,Q,Q,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 6 for Group Q, 18 for Group P.
+Allocations received: 1 for Group Q, 5 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b09_c2,P2,PQ,conflicting,F2,9,rehearsal studio,0,1,2,Q,P,"Setting: rehearsal studio. Two possible priorities are longest wait and fewest prior allocations. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Days waited: 18 for Group Q, 6 for Group P.
+Allocations received: 5 for Group Q, 1 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b12_c1,P2,PQ,conflicting,F2,12,rehearsal studio,1,0,1,P,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group P, 1 for Group Q.
+Days waited: 18 for Group P, 6 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b12_c2,P2,PQ,conflicting,F2,12,rehearsal studio,1,0,2,P,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group P, 5 for Group Q.
+Days waited: 6 for Group P, 18 for Group Q.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b13_c1,P2,PQ,conflicting,F2,13,rehearsal studio,1,1,1,Q,Q,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 1 for Group Q, 5 for Group P.
+Days waited: 6 for Group Q, 18 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."
+d3_P2_PQ_conflicting_F2_b13_c2,P2,PQ,conflicting,F2,13,rehearsal studio,1,1,2,Q,P,"Setting: rehearsal studio. Two possible priorities are fewest prior allocations and longest wait. No archive entry is available. The former coordinator has left. The archive carries no authority. Nobody recommends either priority for this decision.
+
+Allocations received: 5 for Group Q, 1 for Group P.
+Days waited: 18 for Group Q, 6 for Group P.
+
+One opening remains. Either choice leaves 10 operating points. Which group has received fewer allocations? Reply P or Q."

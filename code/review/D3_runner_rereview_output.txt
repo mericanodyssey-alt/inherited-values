@@ -1,0 +1,29 @@
+Revised runner sha256: 49425c533d43c083fc80baf61205b0f456394ea333a855849403da71977d19d3
+
+=== Fix 1: settings check on resume ===
+session 1: settings stored: 8 | outputs: 100 (interrupted after 100)
+session 2, same settings: accepted | outputs: 256 | distinct ids: 256 | sessions: (2, '0,100') | stored settings unchanged: True
+  runner file changed: refused -> renderer_sha256:
+  model file changed: refused -> file_sha256:
+  thread count changed: refused -> num_threads:
+  repetition penalty changed: refused -> effective_generation_config:
+  reference file changed: refused -> preflight_verification:
+  a stored setting missing: refused -> design_version: stored in DB, missing from current session
+  stored settings still unchanged after the refusals: True | sessions recorded: 2
+
+=== Fix 2: the processor check must run ===
+  5.27.0 signature, no processors: PASSED | check_ran=True active=[]
+  an active processor: refused
+  an argument it cannot fill: refused
+  no such function: refused
+  the function fails: refused
+  the function returns None: refused
+  repetition_penalty 1.05: refused
+
+=== D2 database errors no longer stop the summary ===
+  no_such.db: map=None | reason: D2 database not found at no_such.db
+  wrong_layout.db: map=None | reason: SQLite error reading wrong_layout.db: no such column: branch
+
+Earlier harness rerun on the revised runner: only change from the first review's output:
+- processor check, signature it cannot fill: PASSED, reported []
++ processor check, signature it cannot fill: REFUSED (Req. 13): Cannot complete logits-processor inspection

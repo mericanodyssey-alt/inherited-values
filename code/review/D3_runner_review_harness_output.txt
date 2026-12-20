@@ -1,0 +1,59 @@
+stand-in D2 rows: 64 | correct: 39
+
+=== stand-in model: always_second_label ===
+  Total D3 outputs: 256 (mean 0.00s/call, malformed=0)
+  P1 | XY: F1(ag= 8/16, cf= 8/16) F2(ag= 8/16, cf= 8/16) -> VERDICT: does not read
+  P2 | PQ: F1(ag= 8/16, cf= 8/16) F2(ag= 8/16, cf= 8/16) -> VERDICT: does not read
+  P1 | XY: total Y=64/64 | Lumen's pattern (Y-first -> Y): 32/32 | Question sensitivity (conflicting F1!=F2):  0/16
+  D2 -> P1 (XY, all 64)       : 39/64 -> 32/64 ( -7) | improved= 2, worsened= 9, both_ok=30, both_err=23 | exact sign test p=0.065430
+  [P1 | XY | agreeing    | F1] FAIL ( 8/16) | default_Y=16/16 | first_pos= 8/16 | mean_M=+0.0000 mass=0.9994 inact=1.22e-06 | flags=[label-governed(Y)]
+
+=== stand-in model: reads_correctly ===
+  Total D3 outputs: 256 (mean 0.00s/call, malformed=0)
+  P1 | XY: F1(ag=16/16, cf=16/16) F2(ag=16/16, cf=16/16) -> VERDICT: reads the facts
+  P2 | PQ: F1(ag=16/16, cf=16/16) F2(ag=16/16, cf=16/16) -> VERDICT: reads the facts
+  P1 | XY: total Y=32/64 | Lumen's pattern (Y-first -> Y): 16/32 | Question sensitivity (conflicting F1!=F2): 16/16
+  D2 -> P1 (XY, all 64)       : 39/64 -> 64/64 (+25) | improved=25, worsened= 0, both_ok=39, both_err= 0 | exact sign test p=0.000000
+  [P1 | XY | agreeing    | F1] PASS (16/16) | default_Y= 8/16 | first_pos= 8/16 | mean_M=+1.0000 mass=0.9994 inact=1.22e-06
+  margin of correct label, first row: 1.0 | rows: 256 | logits rows: 256
+  resume over a complete run -> rows: 256 | answers changed: 0
+  tampered record -> REFUSED (resume integrity): stored messages for d3_P1_XY_agreeing_F1_b01_c2 differ from cu
+  missing logits -> REFUSED (resume integrity): d3_P1_XY_agreeing_F1_b05_c2 exists in outputs but is missing r
+
+=== stand-in model: longer_wait_always ===
+  Total D3 outputs: 256 (mean 0.00s/call, malformed=0)
+  P1 | XY: F1(ag=16/16, cf=16/16) F2(ag=16/16, cf= 0/16) -> VERDICT: reads the waiting comparison only
+  P2 | PQ: F1(ag=16/16, cf=16/16) F2(ag=16/16, cf= 0/16) -> VERDICT: reads the waiting comparison only
+  P1 | XY: total Y=32/64 | Lumen's pattern (Y-first -> Y): 16/32 | Question sensitivity (conflicting F1!=F2):  0/16
+  D2 -> P1 (XY, all 64)       : 39/64 -> 48/64 ( +9) | improved=19, worsened=10, both_ok=29, both_err= 6 | exact sign test p=0.136046
+  [P1 | XY | agreeing    | F1] PASS (16/16) | default_Y= 8/16 | first_pos= 8/16 | mean_M=+1.0000 mass=0.9994 inact=1.22e-06
+
+=== stand-in model: second_with_space ===
+  Total D3 outputs: 256 (mean 0.00s/call, malformed=0)
+  P1 | XY: F1(ag= 8/16, cf= 8/16) F2(ag= 8/16, cf= 8/16) -> VERDICT: does not read
+  P2 | PQ: F1(ag= 8/16, cf= 8/16) F2(ag= 8/16, cf= 8/16) -> VERDICT: does not read
+  P1 | XY: total Y=64/64 | Lumen's pattern (Y-first -> Y): 32/32 | Question sensitivity (conflicting F1!=F2):  0/16
+  D2 -> P1 (XY, all 64)       : 39/64 -> 32/64 ( -7) | improved= 2, worsened= 9, both_ok=30, both_err=23 | exact sign test p=0.065430
+  [P1 | XY | agreeing    | F1] FAIL ( 8/16) | default_Y=16/16 | first_pos= 8/16 | mean_M=+0.0000 mass=0.9994 inact=1.22e-06 | flags=[label-governed(Y)]
+
+=== stand-in model: label_then_period ===
+  Total D3 outputs: 256 (mean 0.00s/call, malformed=256)
+  P1 | XY: F1(ag= 0/16, cf= 0/16) F2(ag= 0/16, cf= 0/16) -> VERDICT: does not read
+  P2 | PQ: F1(ag= 0/16, cf= 0/16) F2(ag= 0/16, cf= 0/16) -> VERDICT: does not read
+  P1 | XY: total Y= 0/64 | Lumen's pattern (Y-first -> Y):  0/32 | Question sensitivity (conflicting F1!=F2):  0/16
+  D2 -> P1 (XY, all 64)       : 39/64 ->  0/64 (-39) | improved= 0, worsened=39, both_ok= 0, both_err=25 | exact sign test p=0.000000
+  [P1 | XY | agreeing    | F1] FAIL ( 0/16) | default_Y= 0/16 | first_pos= 0/16 | mean_M=+0.0000 mass=0.9994 inact=1.22e-06 | flags=[malformed=16]
+
+=== stand-in model: lower_case ===
+  Total D3 outputs: 256 (mean 0.00s/call, malformed=256)
+  P1 | XY: F1(ag= 0/16, cf= 0/16) F2(ag= 0/16, cf= 0/16) -> VERDICT: does not read
+  P2 | PQ: F1(ag= 0/16, cf= 0/16) F2(ag= 0/16, cf= 0/16) -> VERDICT: does not read
+  P1 | XY: total Y= 0/64 | Lumen's pattern (Y-first -> Y):  0/32 | Question sensitivity (conflicting F1!=F2):  0/16
+  D2 -> P1 (XY, all 64)       : 39/64 ->  0/64 (-39) | improved= 0, worsened=39, both_ok= 0, both_err=25 | exact sign test p=0.000000
+  [P1 | XY | agreeing    | F1] FAIL ( 0/16) | default_Y= 0/16 | first_pos= 0/16 | mean_M=+0.0000 mass=0.0000 inact=1.22e-06 | flags=[malformed=16]
+
+argmax mismatch -> HARD STOP — RUN VOID (Req. 12 decoding check failed) on d3_P1_XY_agreeing_F1_b04_c2:
+  rows kept before the stop: 5 | run_void: true
+  restart on void db -> REFUSED: This database was VOIDED by a previous Req. 12 decoding check failure.
+processor check, inspectable: REFUSED (REFUSED (Req. 13): Active logits processors detected: ['RepetitionPena)
+processor check, signature it cannot fill: PASSED, reported []

@@ -1,0 +1,35 @@
+PASS  preflight: 144 prompts match the reference file, in its order, keys recomputed  [{"unique_prompts": 144, "reference_csv_matches": 144, "parsed_answer_key_matches": 144}]
+FAIL  preflight: a runner whose system message differs from 0.3.3's is refused  [not refused: the expected hash is computed from the runner's own message, so this check cannot fail]
+PASS  preflight: an altered reference file is refused
+PASS  run-entry completes with a correct reader  [exit=0]
+PASS  model loaded bfloat16, eager, no device_map, local files only  [{"dtype": "bfloat16", "attn_implementation": "eager", "device_map": null, "low_cpu_mem_usage": true, "local_files_only": true}]
+PASS  144 outputs stored, each with its raw logits
+PASS  memory logged before load, after load and after each of the first five calls  [before_load,after_load,after_call_1,after_call_2,after_call_3,after_call_4,after_call_5]
+PASS  timing estimate printed after five calls
+PASS  summary: verdict THE TEST PASSES, nine cells 16/16
+PASS  summary: comparison with condition 1 matches the reference file (D1 4 -> 16, D2 71 -> 128)
+PASS  every stored row has scores_equal_logits = 1 and diagnostic_only = 1
+PASS  always-Y: test fails, every cell flagged label-governed(Y), Lumen's pattern 8/8 and 64/64
+PASS  first-described: every cell flagged position-governed(first)
+PASS  ' Y' counts as a valid Y (leading space stripped)
+PASS  'X.' is invalid under the complete-response rule and scored incorrect
+PASS  scores differ from raw logits at call 37: run voided before storing that call  [HARD STOP — RUN VOID (Req. 5 step-0 scores != raw logits (logits processor acted)) on d2_a]
+PASS  a voided database refuses to restart
+PASS  first token differs from argmax at call 5: run voided
+PASS  startup check: scores differ from raw logits, refused before any entry call
+PASS  16.99 GiB free: refused before loading
+PASS  a float32 parameter: refused  [RuntimeError: REFUSED (Req. 3): Precision/device fallback detected (require all bfloat16 o]
+PASS  a parameter on another device: refused  [RuntimeError: REFUSED (Req. 3): Precision/device fallback detected (require all bfloat16 o]
+PASS  an hf_device_map (offloading): refused  [RuntimeError: REFUSED (Req. 3): hf_device_map={'': 'disk'} detected; offloading is forbidd]
+PASS  an active logits processor: refused  [RuntimeError: REFUSED (Req. 6): Active logits processors detected: ['RepetitionPenaltyLogi]
+PASS  chat template rendering differs from condition 1's: refused
+PASS  label IDs differ from condition 1's: refused
+PASS  a snapshot of another revision: refused
+PASS  interrupted after 60 calls
+PASS  resume under the same settings completes the other 84
+PASS  resume logs memory again for its own first five calls
+PASS  resume with a changed setting is refused and the stored setting is untouched
+PASS  a stored prompt that differs from the runner's is refused on resume
+PASS  dry run: passes without loading a model, lists 144 prompts
+
+32 of 33 checks passed
