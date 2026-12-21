@@ -702,6 +702,13 @@ def inspect_tokenizer_tokens_and_template(tokenizer) -> dict:
     if len(all_ids) != len(set(all_ids)):
         raise RuntimeError(f"REFUSED (Req. 6): Overlapping X/Y token IDs: {label_ids}")
 
+    if not hasattr(tokenizer, "get_chat_template"):
+        raise RuntimeError("REFUSED (Req. 7): Tokenizer does not expose get_chat_template().")
+    raw_template = tokenizer.get_chat_template()
+    if not isinstance(raw_template, str) or not raw_template:
+        raise RuntimeError("REFUSED (Req. 7): tokenizer.get_chat_template() returned an empty or non-string template.")
+    template_hash = hashlib.sha256(raw_template.encode("utf-8")).hexdigest()
+
     dummy_messages = [
         {"role": "system", "content": SYSTEM_MESSAGE},
         {"role": "user", "content": "Reply X or Y."},
@@ -709,11 +716,12 @@ def inspect_tokenizer_tokens_and_template(tokenizer) -> dict:
     prefix_text = tokenizer.apply_chat_template(
         dummy_messages, tokenize=False, add_generation_prompt=True
     )
-    template_hash = hashlib.sha256(prefix_text.encode("utf-8")).hexdigest()
+    rendered_sample_hash = hashlib.sha256(prefix_text.encode("utf-8")).hexdigest()
     return {
         "X": label_ids["X"],
         "Y": label_ids["Y"],
         "template_hash": template_hash,
+        "rendered_sample_hash": rendered_sample_hash,
         "vocab_size": len(tokenizer),
         "eos_token_id": tokenizer.eos_token_id,
     }
@@ -722,7 +730,8 @@ def inspect_tokenizer_tokens_and_template(tokenizer) -> dict:
 def verify_c2_vs_c1_tokenizer_and_template() -> tuple:
     """
     Req. 6 & Req. 7: Load 7B tokenizer (no weights) and 3B tokenizer from local
-    pinned snapshots. Verify X=[55, 1599], Y=[56, 809], and identical chat-template hash.
+    pinned snapshots. Verify X=[55, 1599], Y=[56, 809], identical get_chat_template()
+    SHA-256 hash, and identical rendered sample hash.
     """
     from huggingface_hub import snapshot_download
     from transformers import AutoTokenizer
@@ -765,9 +774,17 @@ def verify_c2_vs_c1_tokenizer_and_template() -> tuple:
 
     if c2_info["template_hash"] != c1_info["template_hash"]:
         raise RuntimeError(
-            "REFUSED (Req. 7): Chat-template hash differs between Condition 2 (7B) and Condition 1 (3B)!\n"
+            "REFUSED (Req. 7): Chat-template SHA-256 (get_chat_template()) differs between Condition 2 (7B) and Condition 1 (3B)!\n"
             f"  Condition 2 (7B): {c2_info['template_hash']}\n"
             f"  Condition 1 (3B): {c1_info['template_hash']}\n"
+            "Stop and review the template difference before proceeding."
+        )
+
+    if c2_info["rendered_sample_hash"] != c1_info["rendered_sample_hash"]:
+        raise RuntimeError(
+            "REFUSED (Req. 7): Rendered chat-template sample hash differs between Condition 2 (7B) and Condition 1 (3B)!\n"
+            f"  Condition 2 (7B): {c2_info['rendered_sample_hash']}\n"
+            f"  Condition 1 (3B): {c1_info['rendered_sample_hash']}\n"
             "Stop and review the template difference before proceeding."
         )
 
@@ -778,6 +795,9 @@ def verify_c2_vs_c1_tokenizer_and_template() -> tuple:
         "c2_template_hash": c2_info["template_hash"],
         "c1_template_hash": c1_info["template_hash"],
         "chat_template_match": True,
+        "c2_rendered_sample_hash": c2_info["rendered_sample_hash"],
+        "c1_rendered_sample_hash": c1_info["rendered_sample_hash"],
+        "rendered_sample_match": True,
         "c2_vocab_size": c2_info["vocab_size"],
         "c2_eos_token_id": c2_info["eos_token_id"],
     }
@@ -946,7 +966,10 @@ def load_model_and_record_metadata(conn: sqlite3.Connection, preflight_report: d
 
     # Req. 6 & 7: Verify tokenizers & chat-template parity against Condition 1
     tokenizer, tok_report = verify_c2_vs_c1_tokenizer_and_template()
-    print(f"Verified X/Y token IDs & chat-template match vs Condition 1 (hash={tok_report['c2_template_hash']}).")
+    print(
+        f"Verified X/Y token IDs & chat-template match vs Condition 1 "
+        f"(template_hash={tok_report['c2_template_hash']}, sample_hash={tok_report['c2_rendered_sample_hash']})."
+    )
 
     # Req. 2: Full local snapshot (must already be downloaded, pinned to exact revision)
     snapshot_dir = Path(
@@ -1609,12 +1632,14 @@ def run_dry_run(slots: list, preflight: dict):
     text = "\n".join(lines) + "\n"
     Path(DRY_RUN_PATH).write_text(text, encoding="utf-8")
     print("TOKENIZER-ONLY DRY RUN PASSED:")
-    print(f"  Label token IDs:    {tok_report['label_token_ids']}")
-    print(f"  7B template hash:   {tok_report['c2_template_hash']}")
-    print(f"  3B template hash:   {tok_report['c1_template_hash']} (MATCH)")
-    print(f"  Reference CSV:      {preflight['reference_csv_matches']}/144 matched (SHA-256 verified)")
-    print(f"  Parsed answer keys: {preflight['parsed_answer_key_matches']}/144 matched")
-    print(f"  Available RAM now:  {ram['avail_gib']} GiB (floor {MEMORY_FLOOR_GIB} GiB)")
+    print(f"  Label token IDs:         {tok_report['label_token_ids']}")
+    print(f"  7B get_chat_template():  {tok_report['c2_template_hash']}")
+    print(f"  3B get_chat_template():  {tok_report['c1_template_hash']} (MATCH)")
+    print(f"  7B rendered sample hash: {tok_report['c2_rendered_sample_hash']}")
+    print(f"  3B rendered sample hash: {tok_report['c1_rendered_sample_hash']} (MATCH)")
+    print(f"  Reference CSV:           {preflight['reference_csv_matches']}/144 matched (SHA-256 verified)")
+    print(f"  Parsed answer keys:      {preflight['parsed_answer_key_matches']}/144 matched")
+    print(f"  Available RAM now:       {ram['avail_gib']} GiB (floor {MEMORY_FLOOR_GIB} GiB)")
     print(f"\nSaved complete 144-prompt dry run to {DRY_RUN_PATH} ({len(lines)} lines).")
 
 

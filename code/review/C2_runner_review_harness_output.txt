@@ -23,6 +23,7 @@ PASS  a parameter on another device: refused  [RuntimeError: REFUSED (Req. 3): P
 PASS  an hf_device_map (offloading): refused  [RuntimeError: REFUSED (Req. 3): hf_device_map={'': 'disk'} detected; offloading is forbidd]
 PASS  an active logits processor: refused  [RuntimeError: REFUSED (Req. 6): Active logits processors detected: ['RepetitionPenaltyLogi]
 PASS  chat template rendering differs from condition 1's: refused
+PASS  raw chat template differs but renders the same: refused
 PASS  label IDs differ from condition 1's: refused
 PASS  a snapshot of another revision: refused
 PASS  interrupted after 60 calls
@@ -32,4 +33,4 @@ PASS  resume with a changed setting is refused and the stored setting is untouch
 PASS  a stored prompt that differs from the runner's is refused on resume
 PASS  dry run: passes without loading a model, lists 144 prompts
 
-33 of 33 checks passed
+34 of 34 checks passed

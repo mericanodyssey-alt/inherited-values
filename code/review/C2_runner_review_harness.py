@@ -1,4 +1,4 @@
-# Review harness for run_exp2_c2_v0_4_0.py (condition 2 entry test), written by Claude, 20 Dec 2026.
+# Review harness for run_exp2_v0_4_0.py (condition 2 entry test), written by Claude, 20 Dec 2026.
 # Runs the runner's own code end to end against stand-ins for torch, transformers and huggingface_hub
 # (no model, no network): preflight, the real --run-entry path through load_model_and_record_metadata,
 # run_slot, the database, the memory log, resuming, every refusal and hard stop, and the summary.
@@ -33,8 +33,10 @@ ID = {"X": 55, " X": 1599, "Y": 56, " Y": 809, "x": 1000, ".": 1001}
 DEC = {v: k for k, v in ID.items()}
 class Tok:
     eos_token_id = EOS
-    def __init__(self, template="<|im_start|>{role}\n{content}<|im_end|>\n", ids=None):
+    def __init__(self, template="<|im_start|>{role}\n{content}<|im_end|>\n", ids=None, raw=None):
         self.template, self.ids = template, dict(ID if ids is None else ids)
+        self.raw = raw if raw is not None else "{% jinja stand-in %}" + template
+    def get_chat_template(self): return self.raw
     def __len__(self): return 151665
     def encode(self, s, add_special_tokens=False): return [self.ids[s]] if s in self.ids else [1500, 1501]
     def apply_chat_template(self, msgs, tokenize=False, add_generation_prompt=True):
@@ -217,6 +219,10 @@ for name, kw, needle in [("a float32 parameter", {"bad_param": ("float32", "cpu"
 fresh(); TOKS["c1"] = Tok(template="<|im_start|>{role}\n{content}<|im_end|>\n\n"); CURRENT["model"] = Model(POLICIES["reads_correctly"]); code, out = run_main(["--run-entry"])
 TOKS["c1"] = Tok()
 check("chat template rendering differs from condition 1's: refused", "REFUSED (Req. 7)" in str(code))
+fresh(); TOKS["c1"] = Tok(raw="{% a different template that renders the same %}"); CURRENT["model"] = Model(POLICIES["reads_correctly"]); code, out = run_main(["--run-entry"])
+TOKS["c1"] = Tok()
+if hasattr(Tok(), "get_chat_template") and "get_chat_template" in Path(RUNNER).read_text(encoding="utf-8"):
+    check("raw chat template differs but renders the same: refused", "REFUSED (Req. 7)" in str(code))
 fresh(); TOKS["c2"] = Tok(ids={**ID, "Y": 57}); CURRENT["model"] = Model(POLICIES["reads_correctly"]); code, out = run_main(["--run-entry"])
 TOKS["c2"] = Tok()
 check("label IDs differ from condition 1's: refused", "REFUSED (Req. 6)" in str(code))
