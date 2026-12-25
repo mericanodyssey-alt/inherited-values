@@ -13,10 +13,14 @@ This repository holds the protocols, the code that ran them, and the reference f
 
 The materials here are for Experiment 2 and its model conditions.
 
-## Status, 20 December 2026
+## Status, 25 December 2026
+
+Experiment 2 is stopped. Four models were tried and none passed the entry test, so the main comparison was never run. The question is moving into a new design, and Protocol 0.4.1 stays frozen.
+
+The first two of those models are the ones the files here cover:
 
 - **Condition 1** (Qwen2.5-3B-Instruct, CPU, float32) did not pass the entry diagnostics. In these prompts its answers followed how the prompt was laid out rather than the numbers in it. Diagnostic D3 tried other layouts of the same facts, and none of them worked. Experiment 2 is stopped on this model.
-- **Condition 2** (Qwen2.5-7B-Instruct, CPU, bfloat16) is taking its entry test: diagnostics D1 and D2 exactly as written, 144 prompts. A new condition must pass this test before any baseline is collected.
+- **Condition 2** (Qwen2.5-7B-Instruct, CPU, bfloat16) took the entry test: diagnostics D1 and D2 exactly as written, 144 prompts.
 
 Result summaries are not published here yet.
 
